@@ -1,5 +1,5 @@
-# My menu
-* [[Home]]
+# Code 
+* [[Code]]
 * [[Code]]
 * [User manual][tooling]
 
