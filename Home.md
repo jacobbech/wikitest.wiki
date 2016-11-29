@@ -3,4 +3,4 @@ Welcome to the wikitest wiki!
 
 ladida tooling 
 
-lalala code
+lalala code [Code]
