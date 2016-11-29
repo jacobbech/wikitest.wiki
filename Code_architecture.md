@@ -9,7 +9,7 @@ Picture subsystems
 
 * lalala
 * dadada
-* hihihi
+* hihihi [[ hihihih-text|Code_architecture#hihihi]]
 
 # lalaa
 ## dadada
