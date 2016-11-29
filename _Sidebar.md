@@ -1,6 +1,6 @@
 # Code 
 * [[Code]]
-* [[Code_convention]]
+* [[Code_convention | code conventions]]
 * [[Code_convention]]
 
 # Tooling
