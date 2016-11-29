@@ -1,7 +1,7 @@
 # Code 
 * [[Code]]
 * [[Code_conventionzz | Code_convention]]
-* [[Code_convention]]
+* [[Architecture | Code_architecture]]
 
 # Tooling
 * [[Tooling]]
