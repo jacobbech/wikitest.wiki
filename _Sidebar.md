@@ -5,7 +5,7 @@
 
 # Tooling
 * [[Tooling]]
-* [[Tooling_debug_browser]]
-* [[Tooling_debug_mobile]]
+* [[Browser debugging|Tooling_debug_browser]]
+* [[Mobile debugging|Tooling_debug_mobile]]
 
 [home]: https://github.com/jacobbech/wikitest/wiki/Home
