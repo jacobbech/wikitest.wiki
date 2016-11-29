@@ -1,6 +1,11 @@
 # Code 
 * [[Code]]
-* [[Code]]
-* [User manual][tooling]
+* [[Code_convention]]
+* [[Code_convention]]
+
+# Tooling
+* [[Tooling]]
+* [[Tooling_debug_browser]]
+* [[Tooling_debug_mobile]]
 
 [home]: https://github.com/jacobbech/wikitest/wiki/Home
